@@ -6,7 +6,8 @@ requires = [ "setuptools>=42", "setuptools-scm" ]
 name = "gridgeo"
 description = "Convert UGRID, SGRID, and non-compliant ocean model grids to geo-like objects"
 readme = "README.md"
-license = { text = "BSD-3-Clause" }
+license = "BSD-3-Clause"
+license-files = [ "LICENSE.txt" ]
 maintainers = [ { email = "ocefpaf@gmail.com" }, { name = "Filipe Fernandes" } ]
 requires-python = ">=3.11"
 classifiers = [
@@ -42,16 +43,15 @@ dev = [
   "nbconvert",
   "nbsphinx",
   "pooch",
+  "pytest",
   "pytest-cov",
   "pytest-xdist",
-  "pytest",
   "sphinx",
 ]
 
 [tool.setuptools]
 packages = [ "gridgeo" ]
 platforms = [ "any" ]
-license-files = [ "LICENSE.txt" ]
 zip-safe = true
 
 [tool.setuptools_scm]
